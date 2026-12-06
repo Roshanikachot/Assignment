@@ -1,0 +1,18 @@
+Class: Flat
+
+Data Members:
+- int flat_no
+- char owner[20]
+- int due
+
+Member Functions:
+- void show()
+- void pay_due(int amt)
+
+Mapping (C -> Flat Class):
+- flat_no[5]            -> int flat_no
+- owner[5][20]          -> char owner[20]
+- due[5]                -> int due
+- show_all()            -> void show()
+- pay_due(index, amt)   -> void pay_due(int amt)
+- bad_discount()        -> Removed / controlled inside Flat
